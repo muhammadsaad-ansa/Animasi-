@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101323"><title>ANIMASI Studio</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="logo">✦ ANIMASI</div><span class="pill">AI COLLAB STUDIO</span></header>
+<main>
+<section class="hero"><div class="eyebrow">MULTI-AGENT CREATIVE WORKFLOW</div><h1>Wujudkan dunia <em>3D</em> dari ide.</h1>
+<p>Gemini, Claude, dan ChatGPT bekerja berurutan untuk merancang konsep, storyboard, dan prompt produksi animasi.</p></section>
+<section class="panel"><label for="idea">IDE ANIMASI</label><textarea id="idea" placeholder="Contoh: Kota futuristik dengan karakter robot penjaga..."></textarea>
+<div class="grid"><div><label for="style">GAYA</label><select id="style"><option>Animasi 3D sinematik</option><option>Kartun 3D</option><option>Realistis</option><option>Anime 3D</option><option>Arsitektur 3D</option></select></div>
+<div><label for="quality">KUALITAS TARGET</label><select id="quality"><option>HD</option><option>4K</option><option>8K</option><option>18K</option></select></div></div>
+<label for="duration">DURASI</label><select id="duration"><option>15 detik</option><option>30 detik</option><option>1 menit</option><option>3 menit</option><option>5 menit</option></select>
+<button id="create">✦ MULAI KOLABORASI AI</button><p class="hint">Mode otomatis aktif. Hasil awal berupa rencana produksi dan prompt; rendering 3D/video memerlukan layanan render yang terhubung.</p></section>
+<section class="agents"><h2>Tim AI</h2><div class="agent"><b>01 · Gemini</b><span>Konsep & cerita</span></div><div class="agent"><b>02 · Claude</b><span>Storyboard & detail</span></div><div class="agent"><b>03 · ChatGPT</b><span>Prompt produksi & pemeriksaan</span></div><div class="agent"><b>04 · Render Engine</b><span>Blender / layanan video (integrasi lanjutan)</span></div></section>
+<section class="panel result" id="result" hidden><div class="resulthead"><h2>Rencana Produksi</h2><span id="status" class="pill">SIAP</span></div><pre id="output"></pre><button class="secondary" id="copy">SALIN HASIL</button></section>
+</main><footer>ANIMASI · Studio kreatif AI · API key harus disimpan di server</footer><script src="app.js"></script></body></html>
